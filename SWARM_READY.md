@@ -29,6 +29,12 @@ Start with one writer. Add workers only for disjoint changes or independent expe
 
 The base above is an inspection snapshot, not a permanent working branch. Refresh the actual target branch, current issues, incumbent worker and applicable nested instructions before editing. Preserve unrelated changes and upstream/fork boundaries.
 
+## Upstream-first engineering
+
+Before writing custom code, check existing project capabilities and inspect any relevant upstream source. Follow local conventions for routine edits; for material choices, also inspect upstream documentation and known failures. Prefer a supported upstream fix or integration. Record the source revision, what you reused or ruled out, and why. When incorporating third-party code, pin the selected version or revision, verify license compatibility and preserve required notices.
+
+For a nontrivial defect, record the reproduction command or inputs and observed failure, then identify the cause. Run the focused regression check on the exact fixed candidate and record its actual result; follow the independent exact-candidate verification step below. Keep private repository content, access details and credentials out of external searches and all reports shared outside the authorized project, including nonpublic third-party reports.
+
 ## Execution logic
 
 1. **Recover context.** Read the current issue, work order and last evidence-backed handoff. Keep useful work and the active worker. Record source commit, unresolved criteria and the next action; avoid repeating completed investigation.
